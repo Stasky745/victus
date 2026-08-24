@@ -9,7 +9,7 @@
 # just to produce an arm64 binary. Only the lightweight final stage below
 # (apk add, adduser, a few file ops) actually needs to run as the target
 # architecture.
-FROM --platform=$BUILDPLATFORM golang:1.26-alpine AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS builder
 WORKDIR /src
 ARG TARGETOS
 ARG TARGETARCH
